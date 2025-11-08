@@ -1,0 +1,126 @@
+PYTHON TEST  :  TOPIC STRING TUPLE  LIST DICT SET 
+
+1.   COMPULSORY : 
+Gross Pay, Annual Income and Income Tax Calculator
+
+Write a Python program to calculate the gross pay, annual income, and income tax using the 
+following data.
+The gross pay consists of:
+Basic Pay
+House Rent Allowance (HRA)
+Dearness Allowance (DA)
+Other Allowances
+Transport Allowance (TA)
+Professional Tax
+Employees’ Provident Fund (EPF) 
+
+FORMULA  : Gross Pay = Basic Pay + HRA + DA + Other Allowances + TA - (Professional Tax + EPF)
+| City Tier | Description | HRA             |
+| --------- | ----------- | --------------- |
+| 1         | Metro City  | 0.3 × Basic Pay |
+| 2         | Tier 2 City | 0.2 × Basic Pay |
+| 3         | Tier 3 City | 0.1 × Basic Pay |
+
+Grade Levels and Pay Details: 
+| Grade | Basic Pay (₹) | Other Allowances (₹) |
+| :---- | ------------: | -------------------: |
+| A     |         60000 |                 8000 |
+| B     |         50000 |                 7000 |
+| C     |         40000 |                 6000 |
+| D     |         30000 |                 5000 |
+| E     |         20000 |                 4000 |
+| F     |         10000 |                 3000 | 
+
+
+Tasks:
+1.Input grade level (A–F) and city type (1, 2, or 3).
+2.Calculate Gross Pay for one month.
+3.Calculate Annual Pay = Gross Pay × 12.
+4.Compute Income Tax using the following slabs (as per FY 2022–23):
+
+|     Annual Income (₹) | Tax Rate |
+| --------------------: | -------: |
+|        Up to 2,50,000 |       0% |
+|   2,50,001 – 5,00,000 |       5% |
+|   5,00,001 – 7,50,000 |      10% |
+|  7,50,001 – 10,00,000 |      15% |
+| 10,00,001 – 12,50,000 |      20% |
+| 12,50,001 – 15,00,000 |      25% |
+|       Above 15,00,000 |      30% |
+
+output : 
+
+Enter the grade level (A, B, C, D, E, or F): A
+Enter the city (1 for metro, 2 for tier 2, 3 for tier 3): 1
+Gross Pay of employee is: 110100.0
+Annual Income of employee is: 1321200.0
+Income Tax to be paid by employee is: 142800.0
+
+
+=====================================================================================
+
+2. Write a Python program to drop empty items from a given dictionary.
+Original Dictionary:
+{'c1': 'Red', 'c2': 'Green', 'c3': None}
+New Dictionary after dropping empty items:
+{'c1': 'Red', 'c2': 'Green'}
+
+=====================================================================================
+3. 
+Write a Python program to create a list by concatenating a given list with a range from 1 to n.
+Sample list : ['p', 'q']
+n =5
+Sample Output : ['p1', 'q1', 'p2', 'q2', 'p3', 'q3', 'p4', 'q4', 'p5', 'q5']
+=====================================================================================
+4. 
+Write a Python program to replace the last value of tuples in a list.
+
+Sample list: [[10, 20, 40], [40, 50, 60], [70, 80, 90]]
+Expected Output: [[10, 20, 100], [40, 50, 100], [70, 80, 100]] 
+======================================================================================
+5.
+convert tupe  into the  dict : 
+
+tuplex = ((2, "w"), (3, "r"))
+output  : {'w': 2, 'r': 3}
+===============
+tax = 0
+if annual_income <= 250000:
+    tax = 0
+elif annual_income <= 500000:
+    tax = (annual_income - 250000) * 0.05
+elif annual_income <= 750000:
+    tax = (annual_income - 500000) * 0.10 + 12500
+elif annual_income <= 1000000:
+    tax = (annual_income - 750000) * 0.15 + 37500
+elif annual_income <= 1250000:
+    tax = (annual_income - 1000000) * 0.20 + 75000
+elif annual_income <= 1500000:
+    tax = (annual_income - 1250000) * 0.25 + 125000
+else:
+    tax = (annual_income - 1500000) * 0.30 + 187500
+tax = 0
+if annual_income <= 250000:
+    tax = 0
+elif annual_income <= 500000:
+    tax = (annual_income - 250000) * 0.05
+elif annual_income <= 750000:
+    tax = (annual_income - 500000) * 0.10 + 12500
+elif annual_income <= 1000000:
+    tax = (annual_income - 750000) * 0.15 + 37500
+elif annual_income <= 1250000:
+    tax = (annual_income - 1000000) * 0.20 + 75000
+elif annual_income <= 1500000:
+    tax = (annual_income - 1250000) * 0.25 + 125000
+else:
+    tax = (annual_income - 1500000) * 0.30 + 187500
+
+
+
+
+
+
+
+
+
+
